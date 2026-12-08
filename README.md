@@ -1,12 +1,9 @@
 ... ♤ Call me Rufus!
 Please read DNI on my main strawpage before interacting. And the information provided in my README...
-(im sorry if this readme comes off as too serious or emotional i just had to put very important information! sobs)
+(im sorry if this readme comes off as too serious or emotional i just had to put very important information! sobs) ♤ ...
 
 pps; im usually a very chill and neutral guy 😭 i hope i come off as friendly i really do try to
 im a veryyyy tired individual im constantly exhausted or fatigued.
-
-╰➤ I do not care if you are a spam follower who is in my DNI, I don't check profiles.
-(Regarding this: If you want to be my friend but not actually try to get to know me and just keeping it simple like an 'oomf'/mutual 'friendship', please don't ask to be my friend. (e.g., if you only want me to be in your friends list but actually not get to know me), I don't know why people are like that these days. I'm tired of it as someone who has no actual friends at the moment.)
 _____________________________________________
 NOTE: Interact with very extra care and caution. I am dealing with a lot of stuff currently, so I may act very distantly, detached, rude, aggressive, or even cold. I'm sorry. But that's when I usually have iwec OR iwcaution. If it's only 'iwc', Im just exhausted or bored / sad or contemplative. I'm usually a very tired individual, but I really do try to match your energy.
 
